@@ -1,0 +1,10 @@
+{
+  "name": "node-wasi-2gb-bug",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal reproduction: Node.js WASI CheckType<uint32_t> rejects valid WASM i32 >= 2^31",
+  "type": "module",
+  "scripts": {
+    "test": "node reproduce.mjs"
+  }
+}
